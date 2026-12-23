@@ -68,18 +68,14 @@ El desarrollo se ha planificado en **2 Sprints de una semana** más una fase ini
 | :--- | :--- | :--- | :--- | :--- |
 | **Sprint 0** | 25 nov – 1 dic 2026 | Definición, priorización y estimación del *Product Backlog*. | José Ramón Jusué | — |
 | **Sprint 1** | 2 dic – 9 dic 2026 | 1ª versión funcional con CRUD básico de los 6 recursos (sin valoración ni filtrado). | Yifei Zheng | *El barco de vela* (Miro) |
-| **Sprint 2** | 10 dic – 16 dic 2026 | Filtrado por usuario autenticado, rediseño *frontend* completo y sistema de valoraciones. | Jose Ángel Hernández | Técnica *`+ / - / ?`* (14 pts)[cite: 1, 5] |
+| **Sprint 2** | 10 dic – 16 dic 2026 | Filtrado por usuario autenticado, rediseño *frontend* completo y sistema de valoraciones. | Jose Ángel Hernández |
 
 ---
 
 ## 👥 Equipo de Desarrollo ("Los Arbolitos")
 
-El equipo trabajó organizado en tres parejas de desarrollo[cite: 1]:
+El equipo trabajó organizado en tres parejas de desarrollo:
 
 * **Pareja 1:** Jiling Li & Yifei Zheng
 * **Pareja 2:** Sofía Merino Fernández & Imanol Navarrete Hurtado
-* **Pareja 3:** Jose Ángel Hernández Garnacho & José Ramón Jusué Zavala[cite: 1]
-
-1. **Clonar el repositorio:**
-   ```bash
-   git clone <URL_DEL_REPOSITORIO>
+* **Pareja 3:** Jose Ángel Hernández Garnacho & José Ramón Jusué Zavala
